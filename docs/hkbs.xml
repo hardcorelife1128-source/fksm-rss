@@ -6,14 +6,34 @@
     <description>환경일보 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 29 Nov 2026 01:21:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:30:35 GMT</lastBuildDate>
     <item>
-      <title>한국 보건 ODA, 지속가능한 성과 중심으로 전환해야</title>
+      <title>산림청, 한국형 재선충병 방제 기술 선보여</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839859</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839859</guid>
+    </item>
+    <item>
+      <title>[기고] 2011년의 두 얼굴, 환경안전과 시스템의 윤리를 묻다</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839853</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839853</guid>
+    </item>
+    <item>
+      <title>세리박위드용인 광장서 크리스마스 트리 점등식</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839851</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839851</guid>
+    </item>
+    <item>
+      <title>평택시, 민생경제 회복·미래 성장 기반 확충</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839848</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839848</guid>
+    </item>
+    <item>
+      <title>“지원 끝나도 지속되는 보건 ODA 만들어야”</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839847</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839847</guid>
     </item>
     <item>
-      <title>한국DMZ평화생명동산, 기후위기 대응 군 생태·환경 전문가 양성교육 개최</title>
+      <title>군부대도 녹색병영 문화 확산</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839807</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839807</guid>
     </item>
@@ -53,7 +73,7 @@
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839795</guid>
     </item>
     <item>
-      <title>환경산업기술원, 제주와 탄소중립 실현과 녹색경제 활성화 맞손</title>
+      <title>제주 탄소중립에 환경기술 더한다</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839794</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839794</guid>
     </item>
@@ -98,7 +118,7 @@
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839751</guid>
     </item>
     <item>
-      <title>동북아 6개국, 대기오염·해양보호 등 환경 현안 공동 대응 강화</title>
+      <title>기후·생태 위기에 손잡은 동북아 6개국</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839747</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839747</guid>
     </item>
@@ -228,12 +248,12 @@
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839640</guid>
     </item>
     <item>
-      <title>섬 탐사서 국내 미기록 곤충 발견</title>
+      <title>거문도서 국내 미기록 곤충 발견</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839638</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839638</guid>
     </item>
     <item>
-      <title>동물대체시험 전문인력 양성 협력체계 구축</title>
+      <title>동물대체시험 실무형 인재 양성</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839637</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839637</guid>
     </item>
@@ -986,11 +1006,6 @@
       <title>[기후위기 톡] 기후행동 실천의 기회</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=771412</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=771412</guid>
-    </item>
-    <item>
-      <title>[에코in 인터뷰 ②] 배우 박진희 “친환경 소비는 우리 아이들이 살 지구를 위한 선택”</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=666410</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=666410</guid>
     </item>
   </channel>
 </rss>
