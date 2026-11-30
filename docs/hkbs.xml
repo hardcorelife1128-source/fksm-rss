@@ -6,7 +6,42 @@
     <description>환경일보 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 29 Nov 2026 19:20:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:57:30 GMT</lastBuildDate>
+    <item>
+      <title>부산교통공사, ‘승강기 안전 스토리텔링 매직쇼’ 개최</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839888</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839888</guid>
+    </item>
+    <item>
+      <title>부산시, 건축물관리제도 이행 우수기관 선정</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839887</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839887</guid>
+    </item>
+    <item>
+      <title>부산시, 시민과 함께 숨은 부산제품 찾는다</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839885</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839885</guid>
+    </item>
+    <item>
+      <title>부산시, 식중독 예방관리 최우수기관 선정</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839884</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839884</guid>
+    </item>
+    <item>
+      <title>부산시, ‘차세대 해양모빌리티 글로벌 인증 지원센터’ 조성</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839883</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839883</guid>
+    </item>
+    <item>
+      <title>영등포구, 청년 행정체험단 참여자 모집</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839879</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839879</guid>
+    </item>
+    <item>
+      <title>강릉시, 골목형상점가 12곳 신규 지정</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839876</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=839876</guid>
+    </item>
     <item>
       <title>산림청, 한국형 재선충병 방제 기술 선보여</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=839859</link>
@@ -971,41 +1006,6 @@
       <title>[알랑가몰라] 열었다 닫았다</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=821044</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=821044</guid>
-    </item>
-    <item>
-      <title>[알랑가몰라] 나무만 심나?</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=820805</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=820805</guid>
-    </item>
-    <item>
-      <title>[숲의 미래] 국민 안전과 숲을 지키는 고품질 산악기상 빅데이터</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=779698</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=779698</guid>
-    </item>
-    <item>
-      <title>[기후위기 톡] 녹색전환, 선택이 아닌 필수</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=779338</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=779338</guid>
-    </item>
-    <item>
-      <title>[숲의 미래] 기후변화 속 ‘환경 스트레스’ 적응 우수 수목 연구 필요</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=776401</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=776401</guid>
-    </item>
-    <item>
-      <title>[기후위기 톡] 탄소중립의 해법, 목재에 있다</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=775075</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=775075</guid>
-    </item>
-    <item>
-      <title>[숲의 미래] 다양한 산림밀원이 필요한 꿀벌</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=772874</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=772874</guid>
-    </item>
-    <item>
-      <title>[기후위기 톡] 기후행동 실천의 기회</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=771412</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=771412</guid>
     </item>
   </channel>
 </rss>
