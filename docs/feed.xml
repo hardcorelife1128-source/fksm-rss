@@ -6,7 +6,22 @@
     <description>환경신문 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 01:52:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:49:33 GMT</lastBuildDate>
+    <item>
+      <title>우째 이런 일이... 이 날씨가 사회, 경제에 미치는 파급 아시나요?</title>
+      <link>https://fksm.co.kr/news/79281</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79281</guid>
+    </item>
+    <item>
+      <title>겨울인가, 봄인가…이상고온과 집중호우가 보내는 기후변화의 경고</title>
+      <link>https://fksm.co.kr/news/79280</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79280</guid>
+    </item>
+    <item>
+      <title>자연이 주는 선물, 이걸 고맙다고 해야 하나... 아름답다고 해야 하나...</title>
+      <link>https://fksm.co.kr/news/79279</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79279</guid>
+    </item>
     <item>
       <title>김종양 의원, “경남 3개 철도 노선 제5차 국가철도망 구축계획 반영 환영”</title>
       <link>https://fksm.co.kr/news/79278</link>
@@ -991,21 +1006,6 @@
       <title>정의기억연대, 아프리카 대륙 최초 남아프리카공화국에 ‘평화의 소녀상’ 건립</title>
       <link>https://fksm.co.kr/news/79081</link>
       <guid isPermaLink="true">https://fksm.co.kr/news/79081</guid>
-    </item>
-    <item>
-      <title>서영석 의원, 주민자치회 ‘생활주민’ 참여 보장 법안 발의</title>
-      <link>https://fksm.co.kr/news/79080</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79080</guid>
-    </item>
-    <item>
-      <title>조류 독소, 유전자 검사로 미리 진단</title>
-      <link>https://fksm.co.kr/news/79079</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79079</guid>
-    </item>
-    <item>
-      <title>현장의 걸림돌 걷어내고 ‘햇빛소득마을’ 안착 속도 낸다</title>
-      <link>https://fksm.co.kr/news/79078</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79078</guid>
     </item>
   </channel>
 </rss>
