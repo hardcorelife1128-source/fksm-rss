@@ -6,7 +6,12 @@
     <description>환경신문 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 09 Dec 2026 00:48:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:52:07 GMT</lastBuildDate>
+    <item>
+      <title>보훈부, ‘2027년 보훈 테마활동’ 프로그램 공모... 10일부터 접수</title>
+      <link>https://fksm.co.kr/news/79347</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79347</guid>
+    </item>
     <item>
       <title>해수부, 선박 온실가스 감축 등 국제 해양환경규제 정책설명회 개최</title>
       <link>https://fksm.co.kr/news/79346</link>
@@ -1001,11 +1006,6 @@
       <title>제8회 대한민국 사회연대경제박람회 개막</title>
       <link>https://fksm.co.kr/news/79148</link>
       <guid isPermaLink="true">https://fksm.co.kr/news/79148</guid>
-    </item>
-    <item>
-      <title>경북 문화유산 9건, 보물 등 국가유산 승격·지정</title>
-      <link>https://fksm.co.kr/news/79147</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79147</guid>
     </item>
   </channel>
 </rss>
