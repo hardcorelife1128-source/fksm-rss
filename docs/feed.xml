@@ -6,7 +6,12 @@
     <description>환경신문 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 17 Dec 2026 05:58:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:15:22 GMT</lastBuildDate>
+    <item>
+      <title>(사)숲생태지도자협회, ”2026년 사업공유회 및 회원의 밤“ 성료</title>
+      <link>https://fksm.co.kr/news/79482</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79482</guid>
+    </item>
     <item>
       <title>군포시의회, 공영주차장 이용 편의 개선 촉구</title>
       <link>https://fksm.co.kr/news/79481</link>
@@ -1001,11 +1006,6 @@
       <title>화성 불법매립 ‘구속 송치’ 이어 연천도 적발!</title>
       <link>https://fksm.co.kr/news/79282</link>
       <guid isPermaLink="true">https://fksm.co.kr/news/79282</guid>
-    </item>
-    <item>
-      <title>우째 이런 일이... 이 날씨가 사회, 경제에 미치는 파급 아시나요?</title>
-      <link>https://fksm.co.kr/news/79281</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79281</guid>
     </item>
   </channel>
 </rss>
