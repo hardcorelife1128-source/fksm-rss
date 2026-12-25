@@ -6,7 +6,17 @@
     <description>환경일보 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 06:12:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:57:11 GMT</lastBuildDate>
+    <item>
+      <title>경기도, 어려운 이웃 발굴·지원에 기여한 시군 표창</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842276</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842276</guid>
+    </item>
+    <item>
+      <title>경기도, 수원역 인근에 이동노동자 쉼터 마련</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842275</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842275</guid>
+    </item>
     <item>
       <title>해양수산부, 연안 여객 항로 안정화 지원</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842268</link>
@@ -996,16 +1006,6 @@
       <title>수도권대기환경청장, 제4차 수도권 기후에너지 정책협의체 참석</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841599</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841599</guid>
-    </item>
-    <item>
-      <title>에너지공단, 6000억원 규모 ‘RE100 생산적 금융 펀드’ 신규 조성</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841598</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841598</guid>
-    </item>
-    <item>
-      <title>노동부, 2026년 제8차 고용정책심의회 개최</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841597</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841597</guid>
     </item>
   </channel>
 </rss>
