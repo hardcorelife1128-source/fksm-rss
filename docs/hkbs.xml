@@ -6,7 +6,7 @@
     <description>환경일보 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 27 Dec 2026 01:36:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:55:04 GMT</lastBuildDate>
     <item>
       <title>경기도, 어려운 이웃 발굴·지원에 기여한 시군 표창</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842276</link>
@@ -28,6 +28,16 @@
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842267</guid>
     </item>
     <item>
+      <title>올해 온누리상품권 역대 최대 6.1조원 판매</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842262</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842262</guid>
+    </item>
+    <item>
+      <title>충남형 환경정책 성과 결실</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842261</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842261</guid>
+    </item>
+    <item>
       <title>식약처, 해외직구 화장품 구매·검사 결과 발표</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842256</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842256</guid>
@@ -41,6 +51,11 @@
       <title>에코나우-콘센트릭스, 청소년 2553명과 에너지스쿨 교육 마무리</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842247</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842247</guid>
+    </item>
+    <item>
+      <title>속초시, 민생경제 지원 역량 돋보여</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842245</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842245</guid>
     </item>
     <item>
       <title>‘원조 크리스마스트리’ 구상나무, 김천 수도산서 자생지 확인</title>
@@ -166,6 +181,11 @@
       <title>서천 지진 여파··· 산사태·땅밀림 긴급 점검</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842126</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842126</guid>
+    </item>
+    <item>
+      <title>탄소 포집의 역설··· 잡은 탄소보다 더 내뿜어</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842122</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842122</guid>
     </item>
     <item>
       <title>청주 오창에 ‘에르노클래식청주’ 분양</title>
@@ -986,26 +1006,6 @@
       <title>경기도, ‘반도체 인재포럼·공유대학 성과공유회’ 개최</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841608</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841608</guid>
-    </item>
-    <item>
-      <title>개정 ‘농촌공간재구조화법’ 및 시행령·시행규칙 시행 시작</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841606</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841606</guid>
-    </item>
-    <item>
-      <title>농식품부, ‘예비농업인 역량강화 사업’ 교육기관 신규 모집</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841605</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841605</guid>
-    </item>
-    <item>
-      <title>‘농지법 시행령’ 일부개정안 공포</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841604</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841604</guid>
-    </item>
-    <item>
-      <title>대중교통 이용 시 리튬배터리 반입 안전 수칙 준수해야</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841603</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841603</guid>
     </item>
   </channel>
 </rss>
