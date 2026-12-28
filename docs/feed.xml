@@ -6,7 +6,22 @@
     <description>환경신문 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 08:19:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:05:22 GMT</lastBuildDate>
+    <item>
+      <title>기업 스스로 유해물질 줄인다</title>
+      <link>https://fksm.co.kr/news/79670</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79670</guid>
+    </item>
+    <item>
+      <title>화장품·음료병 포장, 설계 단계부터 환경 부담 줄인다</title>
+      <link>https://fksm.co.kr/news/79669</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79669</guid>
+    </item>
+    <item>
+      <title>송옥주 의원, 국민 안전위한‘관계성범죄 11개 법안’ 대표 발의</title>
+      <link>https://fksm.co.kr/news/79668</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79668</guid>
+    </item>
     <item>
       <title>김상훈 의원, 아동학대 허위신고 방지 및 교권 보호 4법 대표발의</title>
       <link>https://fksm.co.kr/news/79667</link>
@@ -991,21 +1006,6 @@
       <title>해남산 배추, 프랑스 첫 수출길 올랐다…유럽 시장 개척</title>
       <link>https://fksm.co.kr/news/79468</link>
       <guid isPermaLink="true">https://fksm.co.kr/news/79468</guid>
-    </item>
-    <item>
-      <title>광산구, 고사리손으로 키운 과일·채소 팔아 이웃에 나눔</title>
-      <link>https://fksm.co.kr/news/79467</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79467</guid>
-    </item>
-    <item>
-      <title>인삼밭에서 농사도 짓고 전기도 생산, 경북도, 인삼 맞춤형 영농형 태양광 개발</title>
-      <link>https://fksm.co.kr/news/79466</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79466</guid>
-    </item>
-    <item>
-      <title>인천시, 어린이 보호구역 시간제 속도제한 확대</title>
-      <link>https://fksm.co.kr/news/79465</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79465</guid>
     </item>
   </channel>
 </rss>
