@@ -6,7 +6,37 @@
     <description>환경일보 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 29 Dec 2026 11:09:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:53:47 GMT</lastBuildDate>
+    <item>
+      <title>내년부터 고용보험 가입 기준 ‘근로시간→소득’ 전환</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842532</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842532</guid>
+    </item>
+    <item>
+      <title>환경산업기술원, 생활화학제품 출시 전 AI로 점검</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842523</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842523</guid>
+    </item>
+    <item>
+      <title>국산 대형진화차, 조기 실증 착수</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842519</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842519</guid>
+    </item>
+    <item>
+      <title>산림청, 이상기후로 인한 곶감 피해 임가 지원 강화</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842514</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842514</guid>
+    </item>
+    <item>
+      <title>환경공단 올바로시스템, 아시아 최초 국제 인증</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842510</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842510</guid>
+    </item>
+    <item>
+      <title>노동부, ‘청년도전성장지원사업’ 수행 지방정부 모집</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842505</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842505</guid>
+    </item>
     <item>
       <title>식약처, 나트륨·당류 저감 표시 대상 대폭 확대</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842503</link>
@@ -128,7 +158,7 @@
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842436</guid>
     </item>
     <item>
-      <title>해수부, 2027년 수산물 안전성조사 강화··· 검사 항목 39% 확대</title>
+      <title>해양환경 변화 대응 수산물 안전관리 강화</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842435</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842435</guid>
     </item>
@@ -161,6 +191,11 @@
       <title>2027년부터 기본형 공익직불제 ‘비료 사용기준’ 준수 의무 강화</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842421</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842421</guid>
+    </item>
+    <item>
+      <title>농촌진흥청, 농업과학기술정보서비스(ASTIS) 이용자 중심으로 개편</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842420</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842420</guid>
     </item>
     <item>
       <title>농촌진흥청 ‘AI 이삭이’, 2026년 최우수 공공앱 선정</title>
@@ -318,7 +353,12 @@
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842358</guid>
     </item>
     <item>
-      <title>가습기살균제 배상기준 확정</title>
+      <title>핫팩 안전기준 충족, 물주머니 표시 미흡</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842350</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842350</guid>
+    </item>
+    <item>
+      <title>가습기살균제 피해, 손해배상 기준 확정</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842334</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842334</guid>
     </item>
@@ -966,46 +1006,6 @@
       <title>육상풍력 경쟁입찰 300MW 규모 공고</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841878</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841878</guid>
-    </item>
-    <item>
-      <title>컨트롤유니온코리아, ISCC 협력 인증기관 최종 승인</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841877</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841877</guid>
-    </item>
-    <item>
-      <title>산림복지진흥원, 숲체험 어르신 332명 분석 결과 발표</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841876</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841876</guid>
-    </item>
-    <item>
-      <title>유해화학물질 온라인 불법유통 차단 민관 협력</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841875</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841875</guid>
-    </item>
-    <item>
-      <title>[포토] 김성환 장관, 일본 환경성 장관과 양자면담</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841874</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841874</guid>
-    </item>
-    <item>
-      <title>[포토] 김성환 장관, 제27차 한중일 환경장관회의(TEMM27) 참석</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841873</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841873</guid>
-    </item>
-    <item>
-      <title>‘2027 대한민국 ESG 지속가능경영대상’ 공모 시작</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841872</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841872</guid>
-    </item>
-    <item>
-      <title>국립생물자원관, 독도 생물다양성 보전 토론회 개최</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841871</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841871</guid>
-    </item>
-    <item>
-      <title>임업진흥원, 석재분야 한국산업표준 제·개정 의견수렴 실시</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=841870</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=841870</guid>
     </item>
   </channel>
 </rss>
