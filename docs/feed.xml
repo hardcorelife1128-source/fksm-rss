@@ -6,7 +6,12 @@
     <description>환경신문 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 30 Dec 2026 07:58:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:12:48 GMT</lastBuildDate>
+    <item>
+      <title>재생에너지 확충을 서두르지 않으면, 국제사회에 휘둘린다.</title>
+      <link>https://fksm.co.kr/news/79723</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79723</guid>
+    </item>
     <item>
       <title>재생에너지, 지속 가능한 미래를 여는 희망의 에너지</title>
       <link>https://fksm.co.kr/news/79722</link>
@@ -1001,11 +1006,6 @@
       <title>원주지방환경청, 평창강 영월읍지구 하천환경정비사업 준공</title>
       <link>https://fksm.co.kr/news/79523</link>
       <guid isPermaLink="true">https://fksm.co.kr/news/79523</guid>
-    </item>
-    <item>
-      <title>설악산국립공원, 1M 넘게 쌓인 눈 뚫고 탐방객 안전 확보 나서</title>
-      <link>https://fksm.co.kr/news/79522</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79522</guid>
     </item>
   </channel>
 </rss>
