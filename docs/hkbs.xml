@@ -6,7 +6,7 @@
     <description>환경일보 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 00:44:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:28:10 GMT</lastBuildDate>
     <item>
       <title>칠곡군, 군청맛길 식품안심구역 지정</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842687</link>
@@ -66,6 +66,16 @@
       <title>[환경톡톡] 버려진 핫팩에 남은 자원</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842646</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842646</guid>
+    </item>
+    <item>
+      <title>[알랑가몰라] 기후전환 약속</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842645</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842645</guid>
+    </item>
+    <item>
+      <title>[알랑가몰라] 돌려막는 탄소</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842644</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842644</guid>
     </item>
     <item>
       <title>중기부, AI 서비스 사업화 및 데이터 자산화 지원</title>
@@ -643,6 +653,11 @@
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842296</guid>
     </item>
     <item>
+      <title>[포토] 기후전환, 삶으로 잇는 실천</title>
+      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842284</link>
+      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842284</guid>
+    </item>
+    <item>
       <title>경기도, 어려운 이웃 발굴·지원에 기여한 시군 표창</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842276</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842276</guid>
@@ -991,21 +1006,6 @@
       <title>수원특례시 맞춤형 도시 ‘가속’, 첨단산업 기반 ‘지속’</title>
       <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842047</link>
       <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842047</guid>
-    </item>
-    <item>
-      <title>[사설] 기후전환 약속, 삶의 변화로</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842044</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842044</guid>
-    </item>
-    <item>
-      <title>폐기물 이동 경로 추적해 불법 유통 차단</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842043</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842043</guid>
-    </item>
-    <item>
-      <title>동짓날, 국산 팥으로 만드는 디저트 소개</title>
-      <link>https://www.hkbs.co.kr/news/articleView.html?idxno=842026</link>
-      <guid isPermaLink="true">https://www.hkbs.co.kr/news/articleView.html?idxno=842026</guid>
     </item>
   </channel>
 </rss>
