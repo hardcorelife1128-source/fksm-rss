@@ -6,7 +6,12 @@
     <description>환경신문 홈페이지 기사 제목과 원문 링크. 공식 피드가 아닙니다.</description>
     <language>ko</language>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 08:28:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:30:26 GMT</lastBuildDate>
+    <item>
+      <title>이재명 대통령, 2027년 새해 아침 첫 일정 관련 김성완 대변인 서면 브리핑</title>
+      <link>https://fksm.co.kr/news/79751</link>
+      <guid isPermaLink="true">https://fksm.co.kr/news/79751</guid>
+    </item>
     <item>
       <title>2026년 12월 및 연간 소비자물가동향</title>
       <link>https://fksm.co.kr/news/79750</link>
@@ -1001,11 +1006,6 @@
       <title>「초국가범죄 30일 섬멸 작전」 캄보디아 단체송환 포함 역대 최대 146명 송환</title>
       <link>https://fksm.co.kr/news/79552</link>
       <guid isPermaLink="true">https://fksm.co.kr/news/79552</guid>
-    </item>
-    <item>
-      <title>대전시, 한국전쟁의 비극, 대전형무소와 골령골</title>
-      <link>https://fksm.co.kr/news/79551</link>
-      <guid isPermaLink="true">https://fksm.co.kr/news/79551</guid>
     </item>
   </channel>
 </rss>
